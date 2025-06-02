@@ -33,7 +33,7 @@ class AddStudent extends Component {
   render() {
     return (
       <div className="AddStudent-Wrapper">
-        <h1>Add Student:</h1>
+        <h1>Add Student</h1>
         <form onSubmit={this.addStudent}>
           <label htmlFor="name">Name:</label>
           <input
@@ -55,7 +55,7 @@ class AddStudent extends Component {
             name="email"
             onChange={this.onChangeHandler}
             ref="email"
-            pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,4}$"
+            pattern="^[a-zA-Z0-9._%+\-]+@[a-zA-Z0-9.\-]+\.[a-zA-Z]{2,}$"
             className="Add-Student-Input"
             required
             id="email"
